@@ -1,3 +1,7 @@
+デバッグログは障害調査用です。通常の情報収集には[Diagnostics](https://github.com/sayurin/hems_echonet_lite/wiki/Diagnostics)を使用してください。
+
+----
+
 1. 右上のメニューから「デバッグログを有効にする」を選びます。
    <img width="1188" alt="image" src="https://github.com/user-attachments/assets/547540fb-cbce-4f5c-b4cd-4c547282b20d" />
 2. HEMS行のメニューから「再読込」を選ぶと強制的にデバイス検索が走ります。
