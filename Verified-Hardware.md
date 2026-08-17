@@ -12,7 +12,7 @@
 |SHARP|Airest / エアコン V|AY-L28P-W / AY-S28V-W|kkatsura-gif, kimera257|
 |ダイキン|うるさらX RX|F404ATRP-W / AN223AAS-W|kkatsura-gif, suzu-ha|
 |富士通ゼネラル|ノクリア D|AS-D224RKS|kimera257|
-|Panasonic|エオリア Jシリーズ|CS-000000000|eucalyhome|
+|Panasonic|エオリア Jシリーズ|CS-000000000|eucalyhome, kou1342|
 
 # 空気清浄器 - 0x0135
 
