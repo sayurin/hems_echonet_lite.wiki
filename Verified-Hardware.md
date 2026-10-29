@@ -183,3 +183,8 @@ HEMS Echonet Lite Integrationと同じく基本的に制御する側なので、
 |SHARP|HEMSコントローラ|JH-AG01|kkatsura-gif|
 |Nature|Nature Remo E|Remo-3W1|kkatsura-gif|
 |Panasonic|-|-|omi-key|
+
+----
+
+- 2026/10/29 16:00 JST 取得
+- 商品コード は `product_code` フィールドの値
