@@ -67,6 +67,8 @@
 |メーカー|機種名|商品コード|報告者|備考|
 |-------|------|-------------|-----|----|
 |SHARP|SUNVISTA|JH-RWL8|sayurin, karakuri0709, omi-key|各ストリングの入力電流／電圧／電力取得可|
+|京セラ|-|-|gomazo512|
+|オムロン|-|HBS-550|gomazo512|
 
 # 床暖房 - 0x027B
 
@@ -80,6 +82,8 @@
 |-------|------|-------------|-----|----|
 |SHARP|クラウド蓄電池|JH-RWL8|sayurin, karakuri0709|反応が遅い|
 |ニチコン|トライブリッド|ESS-T3X1VPL|ka-ishi|
+|京セラ|-|-|gomazo512|
+|オムロン|-|HBS-550|gomazo512|
 
 # 電気自動車充放電器 - 0x027E
 
@@ -115,6 +119,8 @@ Release E（2014/05/27）以降にのみ対応します。それ以前の形式�
 |-------|------|-------------|-----|----|
 |Panasonic|スマートコスモ用エコーネットライト対応計測セット|MKH73001S1, MKN7350S1|eucalyhome, ms000n|v0.8.9とは相性問題があります|
 |河村電器産業|enステーションEcoEye通信計測ユニット|NSY-4-1|saneshige-oss|
+|京セラ|-|-|gomazo512|
+|オムロン|-|EGS-RM04-M|gomazo512|
 
 # 一般照明 - 0x0290
 
@@ -183,6 +189,7 @@ HEMS Echonet Lite Integrationと同じく基本的に制御する側なので、
 |SHARP|HEMSコントローラ|JH-AG01|kkatsura-gif|
 |Nature|Nature Remo E|Remo-3W1|kkatsura-gif|
 |Panasonic|-|-|omi-key|
+|京セラ|-|-|gomazo512|
 
 ----
 
